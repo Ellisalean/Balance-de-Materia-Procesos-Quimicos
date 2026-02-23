@@ -109,10 +109,10 @@ const slides = [
     type: "hotspot-split",
     explanation: "El balance integral se aplica a procesos por lotes (batch), donde el sistema se carga al inicio y se descarga al final, permaneciendo cerrado durante la operación.",
     hotspots: [
-      { id: 1, x: "30%", y: "53%", title: "Sistema Cerrado", desc: "No hay flujo de entrada ni salida de materia mientras el proceso está en marcha.", icon: Package },
-      { id: 2, x: "60%", y: "53%", title: "Estado Transitorio", desc: "Las propiedades del sistema cambian con el tiempo a medida que avanza el proceso.", icon: Timer },
-      { id: 3, x: "10%", y: "75%", title: "Acumulación", desc: "La materia se acumula o se agota entre el instante inicial y el final.", icon: Database },
-      { id: 4, x: "82%", y: "75%", title: "Carga/Descarga", desc: "La materia solo entra al inicio y sale al finalizar el ciclo de operación.", icon: RefreshCw }
+      { id: 1, x: "30%", y: "58%", title: "Sistema Cerrado", desc: "No hay flujo de entrada ni salida de materia mientras el proceso está en marcha.", icon: Package },
+      { id: 2, x: "60%", y: "58%", title: "Estado Transitorio", desc: "Las propiedades del sistema cambian con el tiempo a medida que avanza el proceso.", icon: Timer },
+      { id: 3, x: "15%", y: "75%", title: "Acumulación", desc: "La materia se acumula o se agota entre el instante inicial y el final.", icon: Database },
+      { id: 4, x: "76%", y: "75%", title: "Carga/Descarga", desc: "La materia solo entra al inicio y sale al finalizar el ciclo de operación.", icon: RefreshCw }
     ],
     image: "https://cdn.myportfolio.com/d435fa58-d32c-4141-8a15-0f2bfccdea41/db9231c0-b401-43f1-a5d0-f36d72dd5cfd_rw_1920.png?h=f15a4f80fe96ccefb9d85e9f60e2dc45",
     icon: Package
